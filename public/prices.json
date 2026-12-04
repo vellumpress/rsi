@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T21:43:07.119Z",
+  "fetchedAt": "2026-12-04T11:11:37.348Z",
   "source": "Yahoo Finance chart API (query1.finance.yahoo.com/v8/finance/chart). No API key.",
   "quotes": {
     "SPY": {
@@ -18,7 +18,7 @@
     "QQQ": {
       "ticker": "QQQ",
       "price": 672.16,
-      "sma200": 684.0692803955078,
+      "sma200": 684.0692776489258,
       "high52w": 762.86,
       "asOf": "2026-12-03",
       "currency": "USD",
