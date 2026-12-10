@@ -1,29 +1,29 @@
 {
-  "fetchedAt": "2026-12-09T07:00:27.492Z",
+  "fetchedAt": "2026-12-10T10:40:53.705Z",
   "source": "Yahoo Finance chart API (query1.finance.yahoo.com/v8/finance/chart). No API key.",
   "quotes": {
     "SPY": {
       "ticker": "SPY",
-      "price": 724.36,
-      "sma200": 732.8419458007812,
+      "price": 724.75,
+      "sma200": 733.0555813598633,
       "high52w": 781.62,
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "currency": "USD",
       "bars": 501,
-      "previousClose": 721.1400146484375,
+      "previousClose": 724.3599853515625,
       "instrumentType": "ETF",
       "quoteType": null,
       "source": "Yahoo Finance chart"
     },
     "QQQ": {
       "ticker": "QQQ",
-      "price": 649.73,
-      "sma200": 684.7731082153321,
+      "price": 653.69,
+      "sma200": 685.0125262451172,
       "high52w": 762.86,
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "currency": "USD",
       "bars": 501,
-      "previousClose": 644.1599731445312,
+      "previousClose": 649.72998046875,
       "instrumentType": "ETF",
       "quoteType": null,
       "source": "Yahoo Finance chart"
